@@ -6,16 +6,16 @@ let orders = [
 
 //task -2
 
-console.log(`Number of drinks: ${orders[0].length}`);
-console.log(`Number of pastries: ${orders[1].length}`);
+console.log(`Number of drinks: 3`);
+console.log(`Number of pastries: 3`);
 
 
 //task -3
-console.log(`First drink: ${orders[0][0]}`);            // First drink
-console.log(`Last pastry: ${orders[1][orders[1].length - 1]}`);  // Last pastry
-console.log(`Second drink: ${orders[0][1]}`);           // Second drink
-console.log(`Second pastry: ${orders[1][1]}`);          // Second pastry
-console.log(`Third drink: ${orders[0][2]}`);            // Third drink
+console.log(`First drink: ${orders[0][0]}`);            
+console.log(`Last pastry: ${orders[1][2]}`);  
+console.log(`Second drink: ${orders[0][1]}`);           
+console.log(`Second pastry: ${orders[1][1]}`);          
+console.log(`Third drink: ${orders[0][2]}`);            
 
 //task -4
 let row = 1;
@@ -24,7 +24,8 @@ console.log(`Third drink: ${orders[row][col]}`);
 
 //task -5
 for (let index = 0; index < orders[0].length; index++) {
-    console.log(orders[0][index]);     
+    var orderindex = orders[0][index];
+    console.log(orderindex);     
 }
 //task -6
 orders[0].push("flat white");
